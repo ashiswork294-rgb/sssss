@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#100f0d" />
+    <title>Room 14 — The Typewriter</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="scene" aria-label="Interactive 3D vintage typewriter room"></canvas>
+      <div class="vignette"></div>
+      <header class="topbar">
+        <div class="brand"><span class="brand-mark">14</span><div><b>ROOM FOURTEEN</b><small>RECORDS & CORRESPONDENCE</small></div></div>
+        <div class="top-actions">
+          <span id="clock" class="clock">--:--:--</span>
+          <button id="muteBtn" class="icon-btn" title="Toggle sound" aria-label="Toggle sound">♫ <span>Sound on</span></button>
+          <button id="newBtn" class="primary-btn">＋ <span>Start new document</span></button>
+        </div>
+      </header>
+      <div class="hint" id="hint">DRAG TO LOOK AROUND · SELECT THE PAPER TO BEGIN</div>
+      <section id="editor" class="editor hidden" aria-label="Typewriter paper editor">
+        <div class="paper-toolbar">
+          <button id="closeBtn" class="close-btn" aria-label="Close document">×</button>
+          <div class="paper-meta"><span id="fileNo">FILE 014-A</span><span id="paperDate"></span></div>
+          <div class="toolbar-right"><span id="pageCount">PAGE 1</span><button id="saveBtn" title="Save document">✓</button></div>
+        </div>
+        <div class="paper-stage">
+          <div class="paper-light"></div>
+          <div class="margin-line"></div>
+          <div id="paperText" class="paper-text" contenteditable="true" spellcheck="false" role="textbox" aria-multiline="true" aria-label="Type your document here"></div>
+          <div class="caret-light"></div>
+        </div>
+        <div class="editor-footer"><span>ESC TO FOLD & FILE</span><span>BACKSPACE · ARROWS · COPY / PASTE</span><span id="wordCount">0 WORDS</span></div>
+      </section>
+      <div id="toast" class="toast"></div>
+      <div class="bottom-note">ARCHIVE ROOM 14 <span>•</span> EST. 1943</div>
+    </div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
